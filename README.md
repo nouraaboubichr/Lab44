@@ -59,3 +59,7 @@ Les configurations alternatives sont isolées par profils pour éviter des colli
 La sélection par propriété utilise un bean primaire nommé selectedDao afin de conserver le bean candidat dao sans collision de nom. Le qualificateur candidate réserve la map aux quatre DAO d'origine.
 Le bean prioritaire est déclaré via @Bean @Primary dans la configuration primary uniquement. L'alias dao pointe vers DaoApi dans le profil alias.
 Le comportement a été compilé avec ECJ (cible Java 11) et vérifié avec les bibliothèques Spring réelles et JUnit.
+<img width="421" height="109" alt="image" src="https://github.com/user-attachments/assets/f930d884-7669-410f-95b2-553cdcfcab05" />
+<img width="427" height="156" alt="image" src="https://github.com/user-attachments/assets/68083bcc-8573-42ba-b2da-8a43eb38af13" />
+
+
